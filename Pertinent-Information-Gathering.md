@@ -38,18 +38,23 @@ we have searched the following information source for reference
 
 
 # ## C.shuttlecock launcher with impact mechanism
-
+The machine movements are basically  controlled by  window power motor. It consists  of  4  movement direction which  is  up,  down, left and  right.   The  basic idea  is  to provide  trainee  all direction  of  shuttle  feeding no  matter  is forehand drive, backhand drive, drop ball or smash.
 |si no|components|mechanism|links|
 |-----|----------|---------|-----|
-|1|spring|||
-|2|shock absorber|||
-|3|left right control motor|||
-|4|up down control motor|||
-|5|IR feeding sensor|||
-|6|touch switch|||
-|7|pull and release motor|||
-|8|up limit touch switch|||
+|1|spring|to lauch the shuttle|https://www.google.com/imgres?imgurl=https%3A%2F%2Fimage.made-in-china.com%2F202f0j00AjaEQtgKbOkZ%2FStainless-Steel-Compression-Spring-Manufacturer-Machine-Spring.jpg&imgrefurl=https%3A%2F%2Fm.made-in-china.com%2Fproduct%2FStainless-Steel-Compression-Spring-Manufacturer-Machine-Spring-745241965.html&tbnid=w4SKZcxwfgr6mM&vet=12ahUKEwjnlM3qx9D1AhWpwjgGHa4rB8QQMygBegUIARDVAQ..i&docid=XY9WQAeq-Q_0aM&w=550&h=550&itg=1&q=spring%20for%20machine&ved=2ahUKEwjnlM3qx9D1AhWpwjgGHa4rB8QQMygBegUIARDVAQ|
+|2|shock absorber|in order to reduce the impact force on the structure after the launch|https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.collinsdictionary.com%2Fimages%2Ffull%2Fshockabsorber_251423926_1000.jpg&imgrefurl=https%3A%2F%2Fwww.collinsdictionary.com%2Fdictionary%2Fenglish%2Fshock-absorber&tbnid=d35IxcNghV54hM&vet=12ahUKEwim5ZCOyND1AhU2imMGHakDBm8QMygBegUIARDbAQ..i&docid=biLHTP0Dr1L6PM&w=1000&h=667&itg=1&q=shock%20absorbers&ved=2ahUKEwim5ZCOyND1AhU2imMGHakDBm8QMygBegUIARDbAQ|
+|3|left right control motor|The  left  and right  motor  just  simply control  the  left  right  movement of  the machine.|https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTePZr6fMprW6BeYzpQjk63vayNcj0EEP0sZDqPEE3RHkPim-zA06Uc2K_t3n38wq3549EtTFm_LEDJ&usqp=CAc|
+|4|up down control motor|Same as the left and right motor, the up and down motor is used to control the up down  movement of  the machine. There are two touch switch sensors to make sure the movement is work under the range. |https://www.google.com/aclk?sa=L&ai=DChcSEwiltoz1yND1AhULmWYCHRbKDPEYABADGgJzbQ&ae=2&sig=AOD64_0A9dL8p2N6eYpyRx78uQMlF3I5MA&ctype=5&q=&ved=2ahUKEwidmoX1yND1AhUwTWwGHdPTAD8Q9aACegQIARBa&adurl=|
+|5|IR feeding sensor|The infra-red  (IR) feeding  sensor  is  waiting  the  shuttle  drop  from  the  feeding  device  which  will install into the machine later on.Once the  sensor senses the  arrival of the shuttle, the center lock will inactivated  and the spring on the  center lock will lock to  the initial point and release the  shooting.|https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.automatedproduction.com%2Fcontent%2Fdam%2Fpublic%2Fgrain-and-protein%2Fautomated-production%2Ffeeding-systems%2Ffeed-delivery%2Fsmartir-ii-feed-sensor%2FSmartIR-II-1440.jpg&imgrefurl=https%3A%2F%2Fwww.automatedproduction.com%2Fen_US%2Fap-products%2Ffeeding%2Ffeed-delivery%2Fsmart-ir-ii-feed-sensor.html&tbnid=oHE-LhJCpywqMM&vet=12ahUKEwi-66idydD1AhUBzaACHRo5DgMQMygAegUIARC8AQ..i&docid=PbCq5QHonaEKHM&w=1440&h=810&itg=1&q=IR%20feeding%20sensor&ved=2ahUKEwi-66idydD1AhUBzaACHRo5DgMQMygAegUIARC8AQ|
+|6|touch switch|There are two touch switch on left and right to make sure the left right movement work is under the range|https://www.amazon.in/Havells-ACMSEIW064-Murano-Electronic-Switch/dp/B00P8TYUAE|
+|7|pull and release motor| First,  the pull  and  release motor releases the picking plate  until  the touch switch touches  the  shooting plate, then the  center  lock will be  activated  and  locked the picking plate with the shooting plate. After that, the pull and release motor will pull both plates up to certain level which within  the range (touch  switch control  the upper limit).|https://www.google.com/imgres?imgurl=http%3A%2F%2Fsc04.alicdn.com%2Fkf%2FH838dfae753b14789a34beb6bcd0d7964g.jpg&imgrefurl=https%3A%2F%2Fwww.alibaba.com%2Fproduct-detail%2FHot-sale-Quick-Release-Helmet-Strap_1600109079144.html&tbnid=bN6YsnQ5BfqErM&vet=12ahUKEwjSo5iyytD1AhWCDbcAHc9BB0QQMygBegQIARBC..i&docid=bsDTgaImdihoTM&w=1002&h=1002&itg=1&q=pull%20and%20release%20motor&ved=2ahUKEwjSo5iyytD1AhWCDbcAHc9BB0QQMygBegQIARBC|
+|8|up limit touch switch||https://www.google.com/imgres?imgurl=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F6a%2FEindschakelaar_op_de_Mallegatsluis_in_Gouda.JPG&imgrefurl=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FLimit_switch&tbnid=yVSyLe2IjmsZmM&vet=12ahUKEwjl06_sytD1AhV7FbcAHSdLBJUQMygDegQIARBC..i&docid=IVog4oD4j2gPKM&w=2832&h=2128&itg=1&q=up%20limit%20touch%20switch&ved=2ahUKEwjl06_sytD1AhV7FbcAHSdLBJUQMygDegQIARBC|
 
+
+
+
+
+![shuttlecock launcher with impact mech](https://www.mdpi.com/sustainability/sustainability-11-03855/article_deploy/html/images/sustainability-11-03855-g001-550.jpg)
 
 
 
