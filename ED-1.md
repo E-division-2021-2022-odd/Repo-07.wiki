@@ -15,3 +15,7 @@
 |any aesthetic specifications?|i want the device to be safe for kids|yes|||
 |do you want any other features to be included?|yes, i want it to be controlled remotely||yes||
 |do you want any specified distance between the user and the device|yes,3_4ft|yes|||
+
+
+# ## **problem definition**
+to design a compact shuttlecock launcher which doesnot exceed the amount 3500 with the dimensions of 1.5ft*1.5ft*1.5ft which is user friendly and remotely accessible and which alerts on completion of task
