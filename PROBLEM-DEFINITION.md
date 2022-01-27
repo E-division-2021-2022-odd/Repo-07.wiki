@@ -6,7 +6,7 @@
 |should be it be user friendly|yes i would like that|yes|||
 |no. of launches at a time?|i want 2 shuttles to launch at a time|yes|||
 |can you specify the costs?|less than 3500|||yes|
-|what about weight?|<1.5kg||yes||
+|what about weight?|<1.5kg|||yes|
 |what are the the dimensions?|1.5ft *1.5ft*1.5ft|||yes|
 |distance between the device and the user?|3-4ft|||yes|
 |anything about the outlook of the device?|i want it to be attractive|yes||
